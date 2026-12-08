@@ -1,0 +1,169 @@
+---
+title: "Farhana Amin"
+permalink: /
+id: home
+---
+<div class="post">
+  <header class="post-header">
+    <h1 class="post-title"><b>Farhana</b> Amin</h1>
+    <p class="desc">PhD Student in CS @ Virginia Tech &middot; PEARL Lab &middot; Efficient Inference for Generative AI</p>
+  </header>
+
+  <article class="about">
+    <aside class="about__side">
+      <div class="profile">
+        <img src="{{ site.author.photo | relative_url }}" alt="Portrait of Farhana Amin" width="900" height="900" fetchpriority="high">
+      </div>
+      <p class="email"><a href="mailto:{{ site.author.email }}">{% include icons/envelope.svg %} {{ site.author.email }}</a></p>
+    <ul class="contact-icons" aria-label="Contact and profiles">
+          <li><a class="cv-pill" href="{{ site.author.cv }}" target="_blank" rel="noopener" title="Curriculum vitae (PDF)">{% include icons/file-pdf.svg %} CV</a></li>
+        <li><a href="{{ site.author.scholar }}" target="_blank" rel="noopener" title="Google Scholar" aria-label="Google Scholar">{% include icons/google-scholar.svg %}</a></li>
+        {% if site.author.github != "" %}<li><a href="{{ site.author.github }}" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub">{% include icons/github.svg %}</a></li>{% endif %}
+        <li><a href="{{ site.author.linkedin }}" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn">{% include icons/linkedin.svg %}</a></li>
+      </ul>
+      <h2 class="about__side-title about__side-title--exp">Experience</h2>
+      <ol class="affil" id="experience">
+        {% for a in site.data.experience.affiliations %}{% unless a.more %}
+        <li class="affil__item">
+          <span class="affil__org">{% if a.org_url %}<a href="{{ a.org_url }}" target="_blank" rel="noopener">{{ a.org }}</a>{% else %}{{ a.org }}{% endif %}</span>{% if a.unit %} ({% if a.unit_url %}<a href="{{ a.unit_url }}" target="_blank" rel="noopener">{{ a.unit }}</a>{% else %}{{ a.unit }}{% endif %}){% endif %}{% if a.location %}<span class="affil__loc">, {{ a.location }}</span>{% endif %}
+          <span class="affil__role"><b>{{ a.role }}</b>, {{ a.when }}.</span>
+          {% if a.note %}<span class="affil__note">{{ a.note }}</span>{% endif %}
+          {% if a.bullets %}<ul class="affil__bullets">{% for b in a.bullets %}<li>{{ b | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>{% endfor %}</ul>{% endif %}
+        </li>
+        {% endunless %}{% endfor %}
+        <li class="affil__more">
+          <details class="moreaffil">
+            <summary><span class="moreaffil__more">See more</span><span class="moreaffil__less">Show fewer</span></summary>
+            <ol class="affil affil--more">
+              {% for a in site.data.experience.affiliations %}{% if a.more %}
+              <li class="affil__item">
+                <span class="affil__org">{% if a.org_url %}<a href="{{ a.org_url }}" target="_blank" rel="noopener">{{ a.org }}</a>{% else %}{{ a.org }}{% endif %}</span>{% if a.unit %} ({% if a.unit_url %}<a href="{{ a.unit_url }}" target="_blank" rel="noopener">{{ a.unit }}</a>{% else %}{{ a.unit }}{% endif %}){% endif %}{% if a.location %}<span class="affil__loc">, {{ a.location }}</span>{% endif %}
+                <span class="affil__role"><b>{{ a.role }}</b>, {{ a.when }}.</span>
+                {% if a.note %}<span class="affil__note">{{ a.note }}</span>{% endif %}
+                {% if a.bullets %}<ul class="affil__bullets">{% for b in a.bullets %}<li>{{ b | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>{% endfor %}</ul>{% endif %}
+              </li>
+              {% endif %}{% endfor %}
+            </ol>
+          </details>
+        </li>
+      </ol>
+
+      <h2 class="about__side-title">Education</h2>
+      <ol class="affil affil--edu">
+        {% for e in site.data.experience.education %}{% unless e.more %}
+        <li class="affil__item">
+          <span class="affil__org">{{ e.degree }}</span>
+          <span class="affil__role">{% if e.org_url %}<a href="{{ e.org_url }}" target="_blank" rel="noopener">{{ e.org }}</a>{% else %}{{ e.org }}{% endif %}, <span class="affil__dates">({{ e.when }})</span></span>
+          {% if e.note %}<span class="affil__note">{{ e.note | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>{% endif %}
+        </li>
+        {% endunless %}{% endfor %}
+        <li class="affil__more">
+          <details class="moreaffil">
+            <summary><span class="moreaffil__more">See more</span><span class="moreaffil__less">Show fewer</span></summary>
+            <ol class="affil affil--more affil--edu">
+              {% for e in site.data.experience.education %}{% if e.more %}
+              <li class="affil__item">
+                <span class="affil__org">{{ e.degree }}</span>
+                <span class="affil__role">{% if e.org_url %}<a href="{{ e.org_url }}" target="_blank" rel="noopener">{{ e.org }}</a>{% else %}{{ e.org }}{% endif %}, <span class="affil__dates">({{ e.when }})</span></span>
+                {% if e.note %}<span class="affil__note">{{ e.note | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>{% endif %}
+              </li>
+              {% endif %}{% endfor %}
+            </ol>
+          </details>
+        </li>
+      </ol>
+
+    </aside>
+
+    <div class="about__main prose">
+      <p>I'm a PhD student in Computer Science at <b>Virginia Tech</b>, advised by Prof. Dimitrios S. Nikolopoulos in the PEARL Lab. I work on <span class="kw">efficient inference for generative AI</span>: making large models faster, smaller, and more energy efficient when they run on real GPUs.</p>
+      <p>My approach is to measure first and then fix. I profile where time, memory, and energy go during inference, and then design methods that remove the waste. I run my experiments on <span class="kw">H200, H100, and A100</span> clusters. I am also part of a funded <a href="https://www.amazon.science/">Amazon</a> and Virginia Tech project on KV-cache sharing for multi-agent LLMs. Before the PhD I worked as a <span class="kw">web developer</span> at Selise Digital Platforms in Dhaka.</p>
+      <p>My <b>PhD research</b> runs along <b>three threads</b>:</p>
+      <div class="threads">
+        <div class="thread thread--1">
+          <h3>Diffusion language models</h3>
+          <p>Faster decoding, serving, and energy control for diffusion LLMs such as LLaDA and Dream. Convergence-aware early stopping, CPU dispatch and batching in serving, and GPU frequency scaling by inference phase.</p>
+          <ul class="thread__refs">
+            <li><a href="{{ '/publications/#cai-dllm' | relative_url }}">CAI-dLLM</a> <span class="venue">INLG &rsquo;26</span></li>
+            <li><a href="{{ '/publications/#dllm-serve' | relative_url }}">dLLM Serving</a> <span class="venue">AI on HPC @ SC &rsquo;26</span></li>
+            <li><a href="{{ '/publications/#e-dllm' | relative_url }}">E-dLLM</a> <span class="venue">SC &rsquo;26 Poster</span></li>
+          </ul>
+        </div>
+        <div class="thread thread--2">
+          <h3>Efficient image diffusion</h3>
+          <p>Mixed precision across timesteps and layers to shrink diffusion models with little quality loss, and multi-GPU parallel inference that combines patch parallelism with Parareal.</p>
+          <ul class="thread__refs">
+            <li><a href="{{ '/publications/#diffpro' | relative_url }}">DiffPro</a> <span class="venue">ECCV &rsquo;26</span></li>
+            <li><a href="{{ '/publications/#divide-conquer-denoise' | relative_url }}">Divide, Conquer, and Denoise</a> <span class="venue">SC &rsquo;25 Poster</span></li>
+          </ul>
+        </div>
+        <div class="thread thread--3">
+          <h3>Systems and energy for LLMs and agents</h3>
+          <p>Energy studies of multimodal LLM inference, KV-cache sharing across agents to cut recomputation, and secure design for agentic AI systems.</p>
+          <ul class="thread__refs">
+            <li><a href="{{ '/publications/#modality-inflation' | relative_url }}">Modality Inflation</a> <span class="venue">IPDPS &rsquo;26</span></li>
+            <li><a href="{{ '/publications/#dllm-serve' | relative_url }}">dLLM Serving</a> <span class="venue">AI on HPC @ SC &rsquo;26</span></li>
+            <li><a href="{{ '/publications/#secure-agentic' | relative_url }}">Secure-by-Design Agentic AI</a> <span class="venue">In preparation</span></li>
+          </ul>
+        </div>
+      </div>
+
+
+      <dl class="skills skills--inline">
+        <dt>Core skills</dt>
+        <dd>
+          <span>Efficient LLM inference</span>
+          <span>Diffusion language models</span>
+          <span>Quantization (INT4 / INT8, GPTQ)</span>
+          <span>LLM serving and batching</span>
+          <span>CUDA Graphs</span>
+          <span>GPU energy and DVFS</span>
+          <span>PyTorch and Hugging Face</span>
+          <span>CUDA, CUTLASS, Nsight</span>
+        </dd>
+      </dl>
+      <p class="avail"><span class="avail__dot" aria-hidden="true"></span><span>Looking for Summer 2027 research internships in efficient LLM inference, serving, and model compression. <a href="mailto:{{ site.author.email }}" class="reach" data-copied="Copied to clipboard!">Please feel free to reach out!</a></span></p>
+      <h2 id="news">News</h2>
+      <ol class="hl" aria-label="Pinned news">
+        {% for n in site.data.news %}{% if n.highlight %}
+        <li class="hl__item hl__item--{{ n.kind }}">
+          <span class="hl__date"><span class="pin" title="Pinned">{% include icons/thumbtack.svg %}</span>{{ n.date }}</span>
+          <span class="hl__head">{{ n.headline | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>
+          {% if n.detail %}<span class="hl__detail">{{ n.detail | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>{% endif %}
+        </li>
+        {% endif %}{% endfor %}
+      </ol>
+      <details class="morenews">
+        <summary><span class="morenews__more">See more news</span><span class="morenews__less">Show fewer</span></summary>
+        <table class="news-table">
+          <tbody>
+            {% for n in site.data.news %}{% unless n.highlight %}
+            <tr>
+              <th scope="row">{{ n.date }}</th>
+              <td>{{ n.headline | markdownify | remove: '<p>' | remove: '</p>' | strip }}{% if n.detail %} <span class="detail">{{ n.detail | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>{% endif %}</td>
+            </tr>
+            {% endunless %}{% endfor %}
+          </tbody>
+        </table>
+      </details>
+    </div>
+  </article>
+
+  <article class="featured">
+    {% assign sel = site.data.publications | where_exp: "p", "p.tags contains 'selected'" %}
+    {% assign n_k = 0 %}{% assign n_d = 0 %}{% assign n_f = 0 %}
+    {% for p in sel %}{% if p.tags contains "dllm" %}{% assign n_k = n_k | plus: 1 %}{% endif %}{% if p.tags contains "vision" %}{% assign n_d = n_d | plus: 1 %}{% endif %}{% if p.tags contains "systems" %}{% assign n_f = n_f | plus: 1 %}{% endif %}{% endfor %}
+    <h2 id="selected">Featured publications</h2>
+    <p class="featured__lede"><a href="{{ '/publications/' | relative_url }}">See all publications</a></p>
+    <div class="filters filters--pills" role="group" aria-label="Filter featured publications">
+      <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All ({{ sel.size }})</button>
+      <button type="button" class="filter filter--1" data-filter="dllm" aria-pressed="false">Diffusion LLMs ({{ n_k }})</button>
+      <button type="button" class="filter filter--2" data-filter="vision" aria-pressed="false">Image diffusion ({{ n_d }})</button>
+      <button type="button" class="filter filter--3" data-filter="systems" aria-pressed="false">Systems &amp; energy ({{ n_f }})</button>
+    </div>
+    <div class="pubs pubs--selected">
+      {% for p in sel %}{% include pub.html pub=p %}{% endfor %}
+    </div>
+    <p class="filters__empty" hidden>No featured publications match this filter.</p>
+  </article>
+</div>

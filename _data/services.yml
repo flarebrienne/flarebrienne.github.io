@@ -1,0 +1,6 @@
+teaching:
+  intro: "Graduate Teaching Assistant, Department of Computer Science, Virginia Tech."
+  duties: "Taught, graded, and mentored undergraduates."
+  courses:
+    - {course: "Systems Programming", when: "Virginia Tech"}
+    - {course: "C/C++ Programming", when: "Virginia Tech"}

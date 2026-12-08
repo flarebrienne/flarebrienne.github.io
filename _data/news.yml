@@ -1,0 +1,50 @@
+# News, newest first.
+#   date      "Mon YYYY"
+#   kind      paper | award | role | talk | service   (marker colour)
+#   headline  short; Markdown links allowed
+#   detail    optional one line of context
+# Items with highlight: true are pinned at the top; the rest sit behind "See more news".
+
+- date: "Nov 2026"
+  kind: talk
+  highlight: true
+  headline: "Presented *Serving Masked Diffusion LLMs* at the AI on HPC Workshop, SC26"
+  detail: "First-author paper. [arXiv](https://arxiv.org/abs/2608.23807)"
+
+- date: "Nov 2026"
+  kind: talk
+  highlight: true
+  headline: "Presented the *E-dLLM* poster at SC26"
+  detail: "Energy-efficient diffusion LLM inference with phase-aware DVFS."
+
+- date: "Oct 2026"
+  kind: talk
+  highlight: true
+  headline: "Presented *CAI-dLLM* at INLG 2026, Utrecht"
+  detail: "First-author paper. [PDF](https://arxiv.org/pdf/2608.22646)"
+
+- date: "2026"
+  kind: paper
+  highlight: true
+  headline: "First-author paper *DiffPro* published at ECCV 2026"
+  detail: "[Paper](https://link.springer.com/chapter/10.1007/978-3-032-37252-9_7)"
+
+- date: "Aug 2026"
+  kind: role
+  headline: "Started work on a funded Amazon and Virginia Tech project on KV-cache sharing for multi-agent LLMs"
+
+- date: "2026"
+  kind: paper
+  headline: "*Modality Inflation* accepted at IEEE IPDPS 2026"
+
+- date: "Dec 2025"
+  kind: role
+  headline: "Completed my M.S. in Computer Science at Virginia Tech"
+
+- date: "Nov 2025"
+  kind: talk
+  headline: "Presented the *Divide, Conquer, and Denoise* poster at SC25"
+
+- date: "Aug 2024"
+  kind: role
+  headline: "Started my Ph.D. in Computer Science at Virginia Tech"

@@ -1,0 +1,123 @@
+# Publications, newest first. Same format as the original template:
+#   key, title, venue, venue_short, year, status, authors (me: true / equal: true), note, tags, links
+#   tags: first-author, journal, selected; research areas: dllm, vision, systems (home-page filters)
+#   thumb: none shows a venue tile. To use a paper figure instead, delete the thumb line and
+#   put a 720x480 image at images/pubs/<key>.webp
+
+- key: diffpro
+  title: "DiffPro: Joint Timestep and Layer-Wise Precision Optimization for Efficient Diffusion Inference"
+  venue: "European Conference on Computer Vision (ECCV)"
+  venue_short: "ECCV 2026"
+  year: 2026
+  authors:
+    - {name: "Farhana Amin", me: true}
+    - {name: "Sabiha Afroz"}
+    - {name: "Kanchon Gharami"}
+    - {name: "Mona Moghadampanah"}
+    - {name: "Dimitrios S. Nikolopoulos"}
+  note: "Chooses precision per layer and skips timesteps together. On DiT-XL/2 it uses 50% of the steps and is 7.9x smaller and 2.7x faster at FID 5.89. On SDXL it cuts memory from 12.9 GB to 2.3 GB and energy by 45%."
+  tags: [first-author, selected, vision]
+  links:
+    - {label: "Paper", url: "https://link.springer.com/chapter/10.1007/978-3-032-37252-9_7"}
+
+- key: cai-dllm
+  title: "CAI-dLLM: Convergence Aware Inference for Diffusion Language Models"
+  venue: "International Natural Language Generation Conference (INLG)"
+  venue_short: "INLG 2026"
+  year: 2026
+  authors:
+    - {name: "Farhana Amin", me: true}
+    - {name: "Sabiha Afroz"}
+    - {name: "Dimitrios S. Nikolopoulos"}
+  note: "Stops refining tokens once they converge. 18.2x faster on LLaDA-8B for GSM8K with no accuracy loss, 13.1x on Dream-7B for HumanEval, and up to 95.3% less energy."
+  tags: [first-author, selected, dllm]
+  links:
+    - {label: "PDF", url: "https://arxiv.org/pdf/2608.22646"}
+
+- key: dllm-serve
+  title: "Serving Masked Diffusion LLMs: Characterization and Design Principles from Real Hardware"
+  venue: "AI on HPC Workshop, International Conference for High Performance Computing, Networking, Storage, and Analysis (SC)"
+  venue_short: "AI on HPC @ SC 2026"
+  year: 2026
+  authors:
+    - {name: "Farhana Amin", me: true}
+    - {name: "Sabiha Afroz"}
+    - {name: "Mona Moghadampanah"}
+    - {name: "Dimitrios S. Nikolopoulos"}
+  note: "Shows that 76% of serving time goes to CPU dispatch, not the GPU. CUDA Graphs recover 48.6%, and synchronized batching gives 16.0x throughput at batch 16."
+  tags: [first-author, selected, dllm, systems]
+  links:
+    - {label: "arXiv", url: "https://arxiv.org/abs/2608.23807"}
+
+- key: e-dllm
+  title: "E-dLLM: Energy-Efficient Diffusion LLM Inference via Phase-Aware DVFS"
+  venue: "Poster, International Conference for High Performance Computing, Networking, Storage, and Analysis (SC)"
+  venue_short: "SC 2026 Poster"
+  year: 2026
+  authors:
+    - {name: "Mona Moghadampanah"}
+    - {name: "X. Li"}
+    - {name: "Farhana Amin", me: true}
+    - {name: "Dimitrios S. Nikolopoulos"}
+  note: "Sets GPU frequency by inference phase. Saves 11.2% to 20.7% energy with at most 1.1% added latency."
+  tags: [selected, dllm, systems]
+  links: []
+
+- key: modality-inflation
+  title: "Modality Inflation: Energy Characterization and Optimization Opportunities for MLLM Inference"
+  venue: "IEEE International Parallel and Distributed Processing Symposium (IPDPS)"
+  venue_short: "IPDPS 2026"
+  year: 2026
+  authors:
+    - {name: "Mona Moghadampanah"}
+    - {name: "A. Rezaei Shahmirzadi"}
+    - {name: "Farhana Amin", me: true}
+    - {name: "Dimitrios S. Nikolopoulos"}
+  tags: [selected, systems]
+  links: []
+
+- key: secure-agentic
+  title: "Secure-by-Design Agentic AI Systems: Architectural Patterns, Trust Boundaries, and Defense-in-Depth Controls"
+  venue: "In preparation"
+  venue_short: "Preprint"
+  status: "in preparation"
+  year: 2026
+  authors:
+    - {name: "Farhana Amin", me: true}
+    - {name: "Kanchon Gharami"}
+    - {name: "S. B. Hakim"}
+    - {name: "Shafika Showkat Moni"}
+  thumb: none
+  tile: "Coming soon"
+  tile_icon: hourglass-half
+  tile_style: soon
+  tags: [first-author, systems]
+  links: []
+
+- key: divide-conquer-denoise
+  title: "Divide, Conquer, and Denoise: Hybrid Parallel Diffusion with Memory-Aware Coarse-to-Fine Inference"
+  venue: "Poster, International Conference for High Performance Computing, Networking, Storage, and Analysis (SC)"
+  venue_short: "SC 2025 Poster"
+  year: 2025
+  authors:
+    - {name: "Farhana Amin", me: true}
+    - {name: "Kanchon Gharami"}
+    - {name: "Dimitrios S. Nikolopoulos"}
+  note: "Combines patch parallelism with Parareal to run diffusion inference across multiple GPUs."
+  tags: [first-author, selected, vision, systems]
+  links: []
+
+- key: trajectoformer
+  title: "TrajectoFormer: Transformer-Based Trajectory Prediction of Autonomous Vehicles with Spatio-Temporal Neighborhood Considerations"
+  venue: "International Journal of Computational Intelligence Systems (IJCIS)"
+  venue_short: "IJCIS 2024"
+  year: 2024
+  authors:
+    - {name: "Farhana Amin", me: true, equal: true}
+    - {name: "Kanchon Gharami", equal: true}
+    - {name: "B. Sen"}
+  note: "Cited 56 times."
+  thumb: none
+  tags: [first-author, journal]
+  links:
+    - {label: "Paper", url: "https://link.springer.com/article/10.1007/s44196-024-00410-1"}

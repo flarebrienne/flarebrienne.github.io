@@ -1,0 +1,50 @@
+---
+title: "Talks & Awards"
+permalink: /awards/
+id: awards
+---
+<header class="page-head">
+  <h1>Talks &amp; Awards</h1>
+  <p class="page-head__lede">Talks, posters, and awards.</p>
+</header>
+
+<section class="section section--talks">
+  <h2>Talks and presentations</h2>
+  <ol class="talks">
+    {% for t in site.data.activities.talks %}
+    <li class="talk">
+      <span class="talk__when">{{ t.when }}</span>
+      <span class="talk__body">
+        <span class="talk__venue">{% if t.venue_url %}<a href="{{ t.venue_url }}" target="_blank" rel="noopener">{{ t.venue }}</a>{% else %}{{ t.venue }}{% endif %}</span>
+        <span class="talk__type">{% include icons/microphone.svg %} {{ t.type }}</span>
+        {% if t.title %}<span class="talk__title">{{ t.title }}</span>{% endif %}
+        {% if t.place %}<span class="talk__place">{% include icons/location-dot.svg %} {{ t.place }}</span>{% endif %}
+      </span>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+
+
+<section class="section">
+  <h2>Awards &amp; scholarships</h2>
+  <ol class="awards">
+    {% for a in site.data.activities.awards %}
+    <li class="award award--{{ a.kind | default: 'award' }}">
+      <span class="award__icon" aria-hidden="true">
+        {%- case a.kind -%}
+          {%- when "fellowship" -%}{% include icons/graduation-cap.svg %}
+          {%- when "competition" -%}{% include icons/trophy.svg %}
+          {%- when "grant" -%}{% include icons/plane.svg %}
+          {%- else -%}{% include icons/award.svg %}
+        {%- endcase -%}
+      </span>
+      <span class="award__when">{{ a.when }}</span>
+      <span class="award__title">{{ a.title }}</span>
+      <span class="award__org">{% if a.org_url %}<a href="{{ a.org_url }}" target="_blank" rel="noopener">{{ a.org }}</a>{% else %}{{ a.org }}{% endif %}</span>
+      {% if a.detail %}<span class="award__detail">{{ a.detail }}</span>{% endif %}
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+

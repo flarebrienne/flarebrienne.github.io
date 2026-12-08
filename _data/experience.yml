@@ -1,0 +1,49 @@
+# Home page data.
+#   affiliations: experience timeline (newest first). Entries with `more: true` sit under "See more".
+#   education:    degree, org, org_url, when, note; `more: true` hides it under "See more".
+
+affiliations:
+  - org: "Virginia Tech"
+    org_url: "https://cs.vt.edu/"
+    unit: "PEARL Lab"
+    location: "Blacksburg, VA"
+    role: "Graduate Research Assistant"
+    when: "Aug 2024 to present"
+    bullets:
+      - "Efficient inference for diffusion language models and image diffusion models"
+      - "Cross-agent KV-cache sharing for multi-agent LLMs, on a funded Amazon and Virginia Tech project"
+      - "GPU energy, serving, and quantization studies on H200, H100, and A100 clusters"
+  - org: "Virginia Tech"
+    org_url: "https://cs.vt.edu/"
+    location: "Blacksburg, VA"
+    role: "Graduate Teaching Assistant"
+    when: "2024 to 2025"
+    note: "Taught, graded, and mentored undergraduates in Systems Programming and C/C++ Programming."
+  - org: "Selise Digital Platforms"
+    location: "Dhaka, Bangladesh"
+    role: "Web Developer"
+    when: "Oct 2023 to May 2024"
+    more: true
+  - org: "RUET R&D Lab"
+    location: "Rajshahi, Bangladesh"
+    role: "Research Assistant"
+    when: "2022 to 2023"
+    note: "Deep learning for vehicle trajectory prediction and protein phosphoglycerylation-site prediction."
+    more: true
+
+education:
+  - degree: "Ph.D. in Computer Science"
+    org: "Virginia Tech"
+    org_url: "https://cs.vt.edu/"
+    when: "Aug 2024 – May 2029 (expected)"
+    note: "Advisor: Prof. Dimitrios S. Nikolopoulos. GPA 4.00."
+  - degree: "M.S. in Computer Science"
+    org: "Virginia Tech"
+    org_url: "https://cs.vt.edu/"
+    when: "Aug 2024 – Dec 2025"
+  - degree: "B.Sc. in Computer Science and Engineering"
+    org: "Rajshahi University of Engineering & Technology (RUET)"
+    org_url: "https://www.ruet.ac.bd/"
+    when: "2019 – 2023"
+    note: "University Scholarship recipient."
+    more: true

@@ -1,0 +1,33 @@
+# Talks & Awards page.
+# awards: {when, title, org, org_url, detail, kind}   kind: fellowship | award | competition | grant
+# talks:  {when, venue, venue_url, type, title, place}
+
+awards:
+  - when: "2019 – 2023"
+    title: "University Scholarship"
+    org: "Rajshahi University of Engineering & Technology (RUET)"
+    detail: "B.Sc. in Computer Science and Engineering."
+    kind: fellowship
+  - when: ""
+    title: "ITEE Fundamental Information Technology Engineer (full passer)"
+    org: "Information Technology Engineers Examination"
+    kind: award
+
+talks:
+  - when: "Nov 2026"
+    venue: "AI on HPC Workshop, SC26"
+    type: "Paper talk"
+    title: "Serving Masked Diffusion LLMs: Characterization and Design Principles from Real Hardware"
+  - when: "Nov 2026"
+    venue: "SC26"
+    type: "Poster"
+    title: "E-dLLM: Energy-Efficient Diffusion LLM Inference via Phase-Aware DVFS"
+  - when: "Oct 2026"
+    venue: "INLG 2026"
+    type: "Paper talk"
+    title: "CAI-dLLM: Convergence Aware Inference for Diffusion Language Models"
+    place: "Utrecht, Netherlands"
+  - when: "Nov 2025"
+    venue: "SC25"
+    type: "Poster"
+    title: "Divide, Conquer, and Denoise: Hybrid Parallel Diffusion with Memory-Aware Coarse-to-Fine Inference"

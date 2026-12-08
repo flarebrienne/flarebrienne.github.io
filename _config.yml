@@ -1,0 +1,65 @@
+# Site settings for Farhana Amin's academic website.
+# Content lives in _data/*.yml (news, publications, experience, activities, services).
+# Layout template adapted from oishee-hoque.github.io (MIT License, see LICENSE).
+
+title: "Farhana Amin"
+description: "PhD student in Computer Science at Virginia Tech working on efficient inference for generative AI: diffusion language models, quantization, LLM serving, and GPU energy."
+url: "https://flarebrienne.github.io"
+baseurl: ""
+lang: en
+timezone: America/New_York
+
+author:
+  name: "Farhana Amin"
+  short_name: "Farhana Amin"
+  email: "afarhana@vt.edu"
+  role: "PhD Student, Computer Science"
+  institution: "Virginia Tech"
+  institution_url: "https://cs.vt.edu/"
+  advisor: "Dimitrios S. Nikolopoulos"
+  photo: "/images/portrait.jpg"
+  cv: "/files/Farhana_Amin_CV.pdf"   # replace this file (same name) to update your CV
+  scholar: "https://scholar.google.com/citations?user=rJGVNmsAAAAJ"
+  linkedin: "https://www.linkedin.com/in/farhana-amin-0223b0172"
+  github: "https://github.com/flarebrienne"
+
+og_image: "/images/og.png"
+
+nav:
+  - title: "About"
+    url: "/"
+  - title: "Publications"
+    url: "/publications/"
+  - title: "Talks & Awards"
+    url: "/awards/"
+  - title: "Teaching"
+    url: "/teaching/"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  smart_quotes: lsquo,rsquo,ldquo,rdquo
+permalink: pretty
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+include:
+  - _pages
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE
+  - README.md
+  - vendor
+  - node_modules
+  - .jekyll-cache
+  - .bundle
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+      image: /images/og.png
